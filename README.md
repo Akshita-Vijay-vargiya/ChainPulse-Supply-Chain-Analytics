@@ -64,3 +64,13 @@ See the reports folder for the project report.
 
 DataCo Smart Supply Chain Dataset.
 
+
+
+\## Dashboard
+
+Interactive Power BI dashboard for delivery, sales, shipping mode, market, and product analysis.
+
+
+
+!\[ChainPulse Power BI Dashboard](powerbi/ChainPulse\_Dashboard.jpg)
+
