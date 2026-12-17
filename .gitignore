@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
+.env.*
+!.env.example
+tokenized_access_logs.csv
+data/processed/*.csv
+dataset/*.csv
+!dataset/DescriptionDataCoSupplyChain.csv
